@@ -1,0 +1,324 @@
+# Credits
+
+The 747-8 Intercontinental web model derives from Robert Jin’s Blender v003 aircraft. The photographs are Robert Jin’s work.
+
+## Folio 2025
+
+Copyright (c) 2025 Bruno Simon. [Folio 2025](https://github.com/brunosimon/folio-2025/tree/70764a94756cc4de564e493c8ba46c4b5fe03ed1), [MIT license](./folio/license.md).
+
+- Oak, birch and cherry tree models, foliage SDF, fences, benches and lanterns include the upstream meshes and embedded palette. Some meshes were decompressed for browser delivery.
+- LineGeometry and WindLineGeometry use the WebGL build of Three.js. The port adjusts curve amplitude and the last tangent.
+- The car is Folio's vehicle model (vehicle/default.glb, unchanged). Its physics copies Folio's PhysicsVehicle tuning: chassis mass and centre of mass, suspension, friction, engine, brakes and steering. The camera follows Folio's View in a three-quarter angle.
+- The landscape, lighting and lens effects adapt World/Trees, World/Foliage, World/Grass, World/WindLines, Cycles/DayCycles, Rendering and Passes/cheapDOF to the flight scene.
+
+## Libraries and fonts
+
+- [PeerJS](https://peerjs.com/) for multiplayer signaling and WebRTC connections, [licenses](./peerjs-license.txt).
+
+- [Three.js](https://github.com/mrdoob/three.js) 0.187.0, [MIT license](./three-license.txt).
+- [Rapier](https://rapier.rs) (@dimforge/rapier3d-compat 0.21.0) for car physics, [Apache License 2.0](./rapier-license.txt).
+- Amatic SC (Vernon Adams, Ben Nathan) and Nunito (Vernon Adams, Jacques Le Bailly) Latin subsets via Fontsource, the same pairing Bruno Simon's Folio uses. Both are under the SIL Open Font License 1.1: see the [Amatic SC license](./fonts/amaticsc-OFL.txt) and the [Nunito license](./fonts/nunito-OFL.txt).
+
+## Spa-Francorchamps
+
+The circuit centreline is adapted from Tomislav Bacinger’s [F1 circuits dataset](https://github.com/bacinger/f1-circuits) under the [MIT licence](/spa-license.txt). The approximate elevation profile uses the [2024 circuit plan](https://porsche-carrera-cup-france.fr/wp-content/uploads/2024/05/PCCF24_Plan_Spa-Francorchamps.pdf). The surrounding island is fictional.
+
+The sky and surface maps use [CC0 assets from Poly Haven](https://polyhaven.com/license). [Kloppenheim 03](https://polyhaven.com/a/kloppenheim_03) by Greg Zaal supplies the skyline and reflections. Pavement and gravel use [Clean Asphalt](https://polyhaven.com/a/clean_asphalt) by Dimitrios Savva and [Floor Pebbles 01](https://polyhaven.com/a/floor_pebbles_01) by Rob Tuytel. The verges use [Grass Ground](https://polyhaven.com/a/grass_ground) by Charlotte Baglioni and [Forest Ground 01](https://polyhaven.com/a/forrest_ground_01) by Rob Tuytel. Cuttings use [Rock Face 03](https://polyhaven.com/a/rock_face_03) by Dario Barresi and Rico Cilliers.
+
+The tree atlas was generated for this project. The pit buildings, grandstands, crowd and night lighting are artistic interpretations.
+
+## Downloadable vehicle editions
+
+The edited GLB models and vehicle thumbnails below retain their original [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/). Edits include fitting the models to the simulator, regrouping moving parts, and simplifying geometry for the browser.
+
+- Air China · based on [Boeing 747-8i](https://sketchfab.com/3d-models/boeing-747-8i-cd1977bedc32412fa1ce2cda23520b84) by [AF267](https://sketchfab.com/jsong.js.us).
+- Cathay Pacific · based on [Cathay Pacific Airbus A350-1041](https://sketchfab.com/3d-models/cathay-pacific-airbus-a350-1041-09293a29a52846b9ae07048d6e588480) by [car66254](https://sketchfab.com/car66254).
+- Airbus demonstrator · based on [A350 V3](https://sketchfab.com/3d-models/a350-v3-674d4d95a43e40ac809a36724d3ba308) by [Newbie99999993](https://sketchfab.com/Newbie99999993).
+- Maybach · based on [Mercedes-Benz W222 S650 Maybach](https://sketchfab.com/3d-models/mercedes-benz-w222-s650-maybach-826120c1976947b6ad308dafb92ef41d) by [DR1KING100K](https://sketchfab.com/DR1KING100K). This edition uses the original FBX mesh and UVs, with materials retuned for the browser.
+
+The following two adapted assets remain under the source models’ [CC BY-NC-SA 4.0 licence](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- Boeing Sunrise · based on [Boeing 747-8i](https://sketchfab.com/3d-models/boeing-747-8i-61b531546bb242f690f87028e333aa5c) by [OUTPISTON](https://sketchfab.com/outpiston).
+- White livery · based on [Airbus A350-1000](https://sketchfab.com/3d-models/airbus-a350-1000-97577f60b81140e995d27dbb0ca36181) by [OUTPISTON](https://sketchfab.com/outpiston).
+
+## Additional vehicles
+
+Scale, articulation, geometry optimization and thumbnails were adapted for the simulator. Adapted assets and previews retain the licences listed below.
+
+- Vc25 · [Air Force One - Boeing 747 VC-25A/B](https://sketchfab.com/3d-models/air-force-one-boeing-747-vc-25ab-327154ad78154f8f9c0ec7169fd4820c) by [bohmerang](https://sketchfab.com/bohmerang) · [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Airbus Bwb · [Airbus Blended Wing Body](https://sketchfab.com/3d-models/airbus-blended-wing-body-e576c9b9c7154e698605f761c7753267) by [Raakesh.Madan](https://sketchfab.com/Raakesh.Madan) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Sa 787 · [Boeing 787-9 Singapore Airlines](https://sketchfab.com/3d-models/boeing-787-9-singapore-airlines-d383b7e3b858407e8cff7365820cc4dd) by [mudkipz321](https://sketchfab.com/mudkipz321) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Qantas 787 · [Boeing 787-9 Qantas Centenary](https://sketchfab.com/3d-models/boeing-787-9-qantas-centenary-4b061566dc5a4495bff5e8c7e911ec4e) by [mudkipz321](https://sketchfab.com/mudkipz321) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- White 787 · [Boeing 787-9](https://sketchfab.com/3d-models/boeing-787-9-95967154ac554bd88b5620613a7c85b3) by [OUTPISTON](https://sketchfab.com/outpiston) · [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- B777 300 · [Boeing 777-300ER Model](https://sketchfab.com/3d-models/boeing-777-300er-model-322e7961d2024bba834887878d2d49a2) by [hakai315](https://sketchfab.com/hakai315) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Ba Concorde · [Concorde_-_ British_ Arways_-](https://sketchfab.com/3d-models/concorde----british--arways-9be01d58f2064d74ab160d910acd0bf1) by [CloudHub](https://sketchfab.com/cloudhub) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Vtol · [vtol helicopter](https://sketchfab.com/3d-models/vtol-helicopter-557fe80d94cb4a45b19d13070662ac48) by [VertaScan](https://sketchfab.com/VertaScan) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Escursion · [Escursion- Air Support Platform](https://sketchfab.com/3d-models/escursion-air-support-platform-7ca3a89a08fb40739197780dc5b14fd7) by [VertaScan](https://sketchfab.com/VertaScan) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Mc20 · [2020 Maserati MC20](https://sketchfab.com/3d-models/2020-maserati-mc20-7d8f1c2a3b3b4809bdd85f2eb8b23ff5) by [supercarmodels](https://sketchfab.com/supercarmodels) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Mc20 Club · [Maserati MC20](https://sketchfab.com/3d-models/maserati-mc20-013ce35092394d328dc2099fe2841ac0) by [Car2022](https://sketchfab.com/Car2022) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Revuelto Factory · [2024 Lamborghini Revuelto](https://sketchfab.com/3d-models/2024-lamborghini-revuelto-6b1217debc3449eabd993c5af8b4a7e5) by [HYPR:IMPS 3D](https://sketchfab.com/HYPRIMPS3D) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Revuelto Duke · [2024 Lamborghini Revuelto Duke Dynamics Bodykit](https://sketchfab.com/3d-models/2024-lamborghini-revuelto-duke-dynamics-bodykit-ab2c18de082e414394597a8fb9314012) by [HYPR:IMPS 3D](https://sketchfab.com/HYPRIMPS3D) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Revuelto Studio · [Lamborghini Revuelto](https://sketchfab.com/3d-models/lamborghini-revuelto-099b60042519463ead19ce054d479724) by [Anatolian Studios](https://sketchfab.com/AnatolianStudios) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Revuelto Outlaw · [Lamborghini Revuelto](https://sketchfab.com/3d-models/lamborghini-revuelto-4258ff5b559c45f2a470344f0e04c8cd) by [Outlaw Games™](https://sketchfab.com/Outlaw_Games) · [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/).
+- Mazda Vision · [Mazda LM Vision | www.vecarz.com](https://sketchfab.com/3d-models/mazda-lm-vision-wwwvecarzcom-f5af3811d7e64eb0b897ec6d4dad984f) by [vecarz](https://sketchfab.com/heynic) · [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Rb19 Oracle · [Oracle Red Bull F1 Car RB19 2023](https://sketchfab.com/3d-models/oracle-red-bull-f1-car-rb19-2023-e4afe46f3aab4b23a418da06fc163821) by [Redgrund](https://sketchfab.com/redgrund) · [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Rb19 Vecarz · [Redbull RB19 Oracle | www.vecarz.com](https://sketchfab.com/3d-models/redbull-rb19-oracle-wwwvecarzcom-9789fd7386ee4924bf8e7ed54577f8cf) by [vecarz](https://sketchfab.com/heynic) · [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Both imported Maybach editions share the original FBX exterior and interior geometry and the supplied DDS textures. The 2020 S 650 edition adds its own 3D grille, bonnet ornament and three-band headlamps based on the [2020 Mercedes-Maybach brochure](https://www.mbusa.com/content/dam/mb-nafta/us/brochures/pdf/MY20_S-Class_Maybach_WebPDF_011320_Optimized.pdf#page=4).
+
+The Airbus BWB edition uses the blue, white and green ZEROe concept scheme and animates the eight fans from the source geometry.
+
+The Maybach mesh uses [Draco](https://github.com/google/draco), [Apache 2.0 license](./fleet/draco/LICENSE.txt).
+
+## Second vehicle collection
+
+The following noncommercial adaptations and their previews retain the licences shown below. Changes include mesh cleanup and compression, texture and paint adjustments, lights, moving wheels, rotors, flaps and landing gear.
+
+### Aircraft and hover carrier
+
+- [Airbus A380 - 841 Lufthansa 100th Year](https://sketchfab.com/models/0de836a0d2b04fdf92f0d56c7886c82b) by [Nobilis 2](https://sketchfab.com/nobilishornet2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Airbus A380-841 Lufthansa](https://sketchfab.com/3d-models/airbus-a380-841-lufthansa-edbffac71f88480c82f5690b777e7416) by [Nobilis 2](https://sketchfab.com/nobilishornet2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Airbus-A380](https://sketchfab.com/3d-models/airbus-a380-49687e726121405d96c7d5be03b5673a) by [davidmarton1987](https://sketchfab.com/davidmarton1987) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Boeing 747 830İ Lufthansa](https://sketchfab.com/3d-models/boeing-747-830i-lufthansa-934101c4f36b4ecab6242a13507954a8) by [Nobilis 2](https://sketchfab.com/nobilishornet2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Boeing 747-830İ Lufthansa 100th Year](https://sketchfab.com/models/df2aa3fd3af94f55af798816c3a0f0ae) by [Nobilis 2](https://sketchfab.com/nobilishornet2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Lockheed Martin SR72 Darkstar · TopGun: Maverick](https://sketchfab.com/3d-models/lockheed-martin-sr72-darkstar-topgun-maverick-3578c297f98e403aa4c079e0c884953b) by [Cem Gürbüz](https://sketchfab.com/cemgurbuz) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Lufthansa Airbus A340-600](https://sketchfab.com/models/499ae6227c734f59a54c101a537ca6c7) by [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [The X Bow Hover Craft Carrier](https://sketchfab.com/3d-models/the-x-bow-hover-craft-carrier-1946896a3022464f971d774c0454d4ca) by [VertaScan](https://sketchfab.com/VertaScan) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [airbus a340](https://sketchfab.com/3d-models/airbus-a340-fc8be80c20224f799429a2dd49847e14) by [zairiqzairiq](https://sketchfab.com/zairiqzairiq) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [airbus a340-200 klm](https://sketchfab.com/3d-models/airbus-a340-200-klm-1f6aa1430f2a4358866a780d1672c346) by [zairiqzairiq](https://sketchfab.com/zairiqzairiq) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### Road and racing cars
+
+- [2016 Bugatti Chiron](https://sketchfab.com/3d-models/2016-bugatti-chiron-065129f73f2849029909d8beeea760ff) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2017 Bugatti Chiron](https://sketchfab.com/models/fcb1596fcbd844369d4571c7c6377460) by [OUTPISTON](https://sketchfab.com/outpiston) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2018 mercedes-benz s63 amg coupe](https://sketchfab.com/3d-models/2018-mercedes-benz-s63-amg-coupe-b6305dd644f6464ea51232b45329d7d9) by [007](https://sketchfab.com/tangwang920) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2020 Mercedes-Benz AMG GT3](https://sketchfab.com/3d-models/2020-mercedes-benz-amg-gt3-758daf8084624e8faefa509e845607bd) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2021 Bugatti Chiron Pur Sport](https://sketchfab.com/3d-models/2021-bugatti-chiron-pur-sport-f791c209b88249e9856a552672b64fea) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2021 Bugatti Chiron Pur Sport Grand Prix Edition](https://sketchfab.com/3d-models/2021-bugatti-chiron-pur-sport-grand-prix-edition-e84e004668784b86b826baead4f50d97) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2021 Cadillac escalade premium luxury](https://sketchfab.com/models/3a63c01d768840aaacbd22cfc5885583) by [Es-star kings](https://sketchfab.com/KINGSLEY_king) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2021 Mercedes-Benz AMG GT Black Series](https://sketchfab.com/3d-models/2021-mercedes-benz-amg-gt-black-series-df992f65277e4865a2531408a6f7c096) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2021 Mercedes-Benz S-Class Maybach](https://sketchfab.com/3d-models/2021-mercedes-benz-s-class-maybach-53c739ff5512413e8d6c373c65b95047) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- [2021 cadillac escalade premium](https://sketchfab.com/3d-models/2021-cadillac-escalade-premium-68aeb9f47afd44158e9cdddc38cc1ca2) by [007](https://sketchfab.com/tangwang920) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2022 Bugatti Chiron Profilee](https://sketchfab.com/3d-models/2022-bugatti-chiron-profilee-b28d46d8d28649729b81472969e35397) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2022 Bugatti Chiron Super Sport](https://sketchfab.com/3d-models/2022-bugatti-chiron-super-sport-6a7520f6853f433eb200ed10fef96f94) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2023 Bugatti Chiron Profilee](https://sketchfab.com/3d-models/2023-bugatti-chiron-profilee-6da5092ee455446cb050e4c6b4a3ac05) by [DisneyCars](https://sketchfab.com/supercarmodels) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2026 Audi R26](https://sketchfab.com/3d-models/2026-audi-r26-32bf228264b047669b100b0f1b8769ac) by [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2026 Mercedes W17](https://sketchfab.com/3d-models/2026-mercedes-w17-b806f1e70aa343219e7158169549b97b) by [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2026 Redbull RB22](https://sketchfab.com/3d-models/2026-redbull-rb22-0a3d24a58e0549d591a5a48c22eec383) by [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Chiron 3D Model](https://sketchfab.com/3d-models/bugatti-chiron-3d-model-7e22b98c801f4acb8bead55ecaeb0f71) by [TechFusion](https://sketchfab.com/ha1525207) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Chiron Mansory](https://sketchfab.com/models/1bad4302097e41dc9b9e04794dd20108) by [VTX](https://sketchfab.com/VTX_car) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [Cadillac Escalade 2021](https://sketchfab.com/3d-models/cadillac-escalade-2021-22e8707798f54d00904805482f771a65) by [Nieve5677](https://sketchfab.com/niev) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Free Lamborghini Revuelto](https://sketchfab.com/3d-models/free-lamborghini-revuelto-cf52245eb68f48daa909c7ad2a8deaa3) by [ALIEEEN](https://sketchfab.com/ALIEEEN) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Lamborghini Countach LPI 800-4](https://sketchfab.com/models/73af43bab25c41d88b80b88ee651b7c8) by [VTX](https://sketchfab.com/VTX_car) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [Lamborghini Countach LPI 800-4](https://sketchfab.com/models/c2e38c488f02448e91bdf2c507ecf78a) by [VTX](https://sketchfab.com/VTX_car) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [Lamborghini Fenomeno 2026](https://sketchfab.com/models/e0cba33b773c4ce58fce3ae67421e62d) by [VTX](https://sketchfab.com/VTX_car) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2024 Lamborghini Revuelto](https://sketchfab.com/3d-models/2024-lamborghini-revuelto-9128ccf717f641b9bcdaa5f06a613f01) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Mercedes-Benz AMG ONE](https://sketchfab.com/3d-models/mercedes-benz-amg-one-026d65d979174b4d8c71cad156282cf5) by [DRIVER-FIRE](https://sketchfab.com/DRIVER-FIRE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Mercedes-Benz S-Class Maybach](https://sketchfab.com/models/9c8dd357d9c149bcbe799c0f3b9b3a10) by [Belmihoub](https://sketchfab.com/belmihoubm1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Mercedes-Benz s63 Coupe Brabus 800](https://sketchfab.com/3d-models/mercedes-benz-s63-coupe-brabus-800-1b79ffa597de49d188537b3f40aa8b50) by [Black Snow](https://sketchfab.com/BlackSnow02) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Mersedes- Benz Maybach GLS 600](https://sketchfab.com/3d-models/mersedes-benz-maybach-gls-600-34c4687ba8204efaa7551afea9f5689f) by [Black Snow](https://sketchfab.com/BlackSnow02) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Mersedes  Benz  Maybach  Gl S 600](https://sketchfab.com/3d-models/mersedes--benz--maybach--gl-s-600-eef6f8804ca04ca4bca0385abf2d056f) by [rexrain studio](https://sketchfab.com/akamujoshua) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Range Rover (L405)](https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff) by [SLB](https://sketchfab.com/SLBofficial) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Third vehicle collection
+
+These noncommercial adaptations and preview images retain the individual licences below. Changes include scale, mesh and texture compression, wheel separation, steering and lighting.
+
+- [( FREE ) Lamborghini Terzo Millennio](https://sketchfab.com/3d-models/free-lamborghini-terzo-millennio-7ad3dffa9d344c3c978eafcc220cb709) by [SDC PERFORMANCE™️](https://sketchfab.com/3Duae) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- [2019 McLaren Senna](https://sketchfab.com/3d-models/2019-mclaren-senna-6924eb7b4dde44b19d87c8c31edc74b4) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2020 Mercedes-Benz G-Class AMG G 63](https://sketchfab.com/3d-models/2020-mercedes-benz-g-class-amg-g-63-64db1862be754722bbf4f23695bf06a5) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2020 Mercedes-Benz G-Class AMG G63](https://sketchfab.com/3d-models/2020-mercedes-benz-g-class-amg-g63-52296f1a65d54a85a2ed7cb67604e554) by [Outlaw Games™](https://sketchfab.com/Outlaw_Games) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- [2022 Rolls-Royce Phantom Extended Series II](https://sketchfab.com/3d-models/2022-rolls-royce-phantom-extended-series-ii-1923bdcbc32f442e97dd49201aa2c928) by [ig.ghazigfx](https://sketchfab.com/ig.ghazigfx) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [2025 McLaren W1](https://sketchfab.com/3d-models/2025-mclaren-w1-519ee6f9089b4d548cd4384ef159f62e) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2025 Mercedes-Benz G-Class AMG G 63](https://sketchfab.com/3d-models/2025-mercedes-benz-g-class-amg-g-63-f583b5bfc17346c08573dc4f1edebefe) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [Aquaris](https://sketchfab.com/3d-models/aquaris-536c520fbba247029cce4e1ee26891b6) by [Arty Locksmith](https://sketchfab.com/artylocksmith) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [FREE - McLaren P1 MSO](https://sketchfab.com/3d-models/free-mclaren-p1-mso-c7687064e08c4be9a0af88e98bcf0a8e) by [bohmerang](https://sketchfab.com/bohmerang) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [Mclaren P1 | www.vecarz.com](https://sketchfab.com/3d-models/mclaren-p1-wwwvecarzcom-adae2edc721e4ce7b31c1d06a581e30a) by [vecarz](https://sketchfab.com/heynic) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Mclaren-765lt  ( With Windows ) V2](https://sketchfab.com/3d-models/mclaren-765lt-with-windows-v2-cc1876d0179b42aeb31e004c01a857da) by [Sloftm_Carz](https://sketchfab.com/SLBofficial) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Rolls Royce Cullinan](https://sketchfab.com/3d-models/rolls-royce-cullinan-61f16a1d5be2403abcdd8fa552f730f7) by [NewViStudios](https://sketchfab.com/newvistudios) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Rolls Royce Cullinan](https://sketchfab.com/3d-models/rolls-royce-cullinan-3dd0e7e7a65b4b2b8830eea5a7949cbd) by [Nieve5677](https://sketchfab.com/niev) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Rolls-Royce Ghost](https://sketchfab.com/3d-models/rolls-royce-ghost-4a590f4afa094fa8b407a14db77a63a8) by [Black Snow](https://sketchfab.com/BlackSnow02) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Gallery render only · [Rolls Royce BoatTail](https://sketchfab.com/3d-models/rolls-royce-boattail-a43a8ba1f0bc404494468abea2523823) by [MojoLeeDa](https://sketchfab.com/moco80) · [Sketchfab Standard](https://sketchfab.com/licenses).
+
+## Harbour
+
+- [Yacht](https://sketchfab.com/3d-models/yacht-5d8bd8b42bbc4cb1ad42d5ae68a63794) by [Gman The Cruise Dude](https://sketchfab.com/gmanisdabossatbeastmode), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reoriented, rescaled, compressed and adjusted hull and glass materials.
+- [Celebrity Cruise](https://sketchfab.com/3d-models/celebrity-cruise-0a14e351a87c476b89b25cc343f924df) by [Gman The Cruise Dude](https://sketchfab.com/gmanisdabossatbeastmode), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Removed an off-ship reference figure, reoriented and compressed the mesh, adjusted surface materials and waterline.
+
+## Flight deck and radio
+
+- V1 from the supplied *Airbus V1 Callout* by FoxtrotYT. Radio heights from *Freakishly High Quality Boeing GPWS Callouts* by EASsirenVids 01.
+- English and Mandarin radio dialogue and the “Retard” cue were synthesized with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) using sherpa-onnx. The simulated airport and its procedures are for play only.
+
+## Terminal and vehicle previews
+
+- [low poly airport](https://sketchfab.com/3d-models/low-poly-airport-c90d33875c824a1884a1dc936db405a3) by [pilotcandle5470](https://sketchfab.com/runzew68), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The passenger hall was extracted, scaled, reoriented and given new glazing. New jet bridges follow the stand positions.
+- The vehicle previews are renders of the models credited above. The Lufthansa A340 is fitted as a -300. The Airbus and fictional KLM versions are fitted as -600s.
+- Bugatti, Lamborghini, Mercedes-Benz, McLaren and Rolls-Royce emblems from [Car Logos Dataset](https://github.com/filippofilip95/car-logos-dataset), sourced from Carlogos.org, cropped for the directory. The [Mercedes-AMG logo](https://www.mercedes-amg.com/amg-logo.svg) uses a dark fill for the light background. The Overture uses the [Boom mark](https://boomsupersonic.com/assets/svg/logo.svg) adapted to the fin. Trademarks belong to their respective owners.
+
+## Additional vehicles from collection three
+
+Vehicle conversions include scale, materials, compression, wheel or aircraft controls and lights. Adaptations retain the respective source licenses. SC20 and Disney Wish are supplied as the original GLB files, with placement and controls handled at runtime.
+
+- [2011 Bugatti Veyron 16.4 Super Sport](https://sketchfab.com/3d-models/2011-bugatti-veyron-164-super-sport-a05711401f484a749674c1314bf7ef20) by OUTPISTON (https://sketchfab.com/outpiston), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2011 Lamborghini Aventador LB★WORKS Limited](https://sketchfab.com/3d-models/2011-lamborghini-aventador-lbworks-limited-94a4c0fcd6e2456dbe6d4f10b872b828) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- 2011 Lamborghini Aventador LP700-4 — supplied model, no embedded author or license credit.
+- [2012 Bugatti Veyron Super Sport - Patrol](https://sketchfab.com/3d-models/2012-bugatti-veyron-super-sport-patrol-6b43ac3a3aac432da07c8667cdb64cb6) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2019 Bugatti Divo](https://sketchfab.com/3d-models/2019-bugatti-divo-7849e9f9cf2347c28fb5e41b1629991c) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2019 Bugatti Divo 110 Ans](https://sketchfab.com/3d-models/2019-bugatti-divo-110-ans-ece4243c5b4249169988a95a5e744a16) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2019 Bugatti La Voiture Noire](https://sketchfab.com/3d-models/2019-bugatti-la-voiture-noire-5a4f0bad5ecb4fccafa2ea36f9bfaeea) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2019 Lamborghini Aventador SVJ 63](https://sketchfab.com/3d-models/2019-lamborghini-aventador-svj-63-b020b83d9b7848949557a4036819ff1b) by 007 (https://sketchfab.com/tangwang920), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- 2020 Bugatti Centodieci — supplied model, no embedded author or license credit.
+- 2020 Bugatti La Voiture Noire — supplied model, no embedded author or license credit.
+- [2020 Lamborghini Sian](https://sketchfab.com/3d-models/2020-lamborghini-sian-df1917d8890d454d9cb72347729efd2d) by Tiaan.Pretorius (https://sketchfab.com/Tiaan.Pretorius), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [2020 Lamborghini Siàn FKP 37](https://sketchfab.com/3d-models/2020-lamborghini-sian-fkp-37-89edbaddc2fe49cd95a189ddb71f1826) by DisneyCars (https://sketchfab.com/supercarmodels), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [2020 Lamborghini Síán FKP 37 Ad Personam](https://sketchfab.com/3d-models/2020-lamborghini-sian-fkp-37-ad-personam-ccc09690ad574630bc5f26d77ed4f467) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [2023 Bugatti Chiron Profilee](https://sketchfab.com/3d-models/2023-bugatti-chiron-profilee-6da5092ee455446cb050e4c6b4a3ac05) by DisneyCars (https://sketchfab.com/supercarmodels), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [2025 Bugatti Bolide](https://sketchfab.com/3d-models/2025-bugatti-bolide-76e2690a8baf4850a6baeaa245e468eb) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [2026 Bugatti Tourbillon](https://sketchfab.com/3d-models/2026-bugatti-tourbillon-4f63f5a74611477989cefd9861b9784a) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Air New Zealand Boeing 777-300 — supplied model, no embedded author or license credit.
+- Boeing 777-200ER American Airlines — supplied model, no embedded author or license credit.
+- [Boeing 777-306 klm orange](https://sketchfab.com/3d-models/boeing-777-306-klm-orange-4f8982baead44e7fb2bacea96a4f2322) by zairiqzairiq (https://sketchfab.com/zairiqzairiq), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti - La Voiture Noire](https://sketchfab.com/3d-models/bugatti-la-voiture-noire-b713f2e7c48842c194084cf42b0b7a5f) by SINNIK (https://sketchfab.com/sinnik), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Bolide](https://sketchfab.com/3d-models/bugatti-bolide-bbbb83ffd9ec4619b8d51b32a1c677cd) by DRIVER-FIRE (https://sketchfab.com/DRIVER-FIRE), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Bugatti Bolide 2024 · www.vecarz.com — supplied model, no embedded author or license credit.
+- [Bugatti Destrier](https://sketchfab.com/3d-models/bugatti-destrier-40f60b384cdb44858983d60151397179) by let's not care abt it (https://sketchfab.com/Pie-The-destroyer-of-the-World), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Divo](https://sketchfab.com/3d-models/bugatti-divo-15bd6652488e450ab4a0ca34c8d57579) by GT Cars: Hyperspeed (https://sketchfab.com/Car2022), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Divo](https://sketchfab.com/3d-models/bugatti-divo-77c0448b1f68438a826ad1c0594d49a1) by SLB (https://sketchfab.com/SLBofficial), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti EB110 SS ️🤍💙](https://sketchfab.com/3d-models/bugatti-eb110-ss-c8834280effb4b578e6ecbe10aeb5798) by ᗩᒪE᙭. Kᗩ.🚗 (https://sketchfab.com/Alex.Ka.), [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/).
+- [Bugatti Mistral W16](https://sketchfab.com/3d-models/bugatti-mistral-w16-8150db6ea3e04e1ab57b6675cf70a476) by VTDAT23 (https://sketchfab.com/VTDAT23), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Tourbillon 2024](https://sketchfab.com/3d-models/bugatti-tourbillon-2024-c992c9bc9ba8427197d5fe380eaa2b31) by MdMahib (https://sketchfab.com/MdMahib), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti Tourbillon 2026 | www.vecarz.com](https://sketchfab.com/3d-models/bugatti-tourbillon-2026-wwwvecarzcom-c18b3cc96c6342d5a22315289f901706) by vecarz (https://sketchfab.com/heynic), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Bugatti W16 Mistral](https://sketchfab.com/3d-models/bugatti-w16-mistral-7e2e68144e6c49a0bef8f887886be8b9) by kevin (ケビン) (https://sketchfab.com/sohyalebret), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- Emirates Boeing 777-200 — supplied model, no embedded author or license credit.
+- [2019 Lamborghini Aventador SVJ](https://sketchfab.com/3d-models/2019-lamborghini-aventador-svj-1910d24bbad34fdda0c4fe30f01b3cc1) by Ddiaz Design (https://sketchfab.com/ddiaz-design), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Lamborghini Aventador SVJ Mansory Twin Turbo PBR](https://sketchfab.com/3d-models/lamborghini-aventador-svj-mansory-twin-turbo-pbr-7fc25aa2e7a24e28be35829d635e93fa) by VTX (https://sketchfab.com/VTX_car), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Lamborghini Aventador SVJ Roadster — supplied model, no embedded author or license credit.
+- [Lamborghini Aventador](https://sketchfab.com/3d-models/lamborghini-aventador-888e37a3641d4f7b94bc1a39396e2441) by Arion Digital (https://sketchfab.com/andrewswihart), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Lamborghini Aventador](https://sketchfab.com/3d-models/lamborghini-aventador-2263b49846d840618046538012720c59) by BlackCube (https://sketchfab.com/blackcube4), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Lamborghini Sian FKP 37 Custom](https://sketchfab.com/3d-models/lamborghini-sian-fkp-37-custom-d3e826e00ad14187b77ea2dcc0a20360) by Jumping Jax (https://sketchfab.com/JumpingJax), [CC-BY-NC-4.0](http://creativecommons.org/licenses/by-nc/4.0/).
+- Scania Touring (2026) — supplied model, no embedded author or license credit.
+- [Susan G Komen American Airlines Boeing 777-200ER](https://sketchfab.com/3d-models/susan-g-komen-american-airlines-boeing-777-200er-89cc3d664506493f8148d0e02727a5fb) by OUTPISTON (https://sketchfab.com/outpiston), [CC-BY-NC-SA-4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/).
+- [Wallpaper 7680x2160 - Lamborghini Aventador SVJ](https://sketchfab.com/3d-models/wallpaper-7680x2160-lamborghini-aventador-svj-f6d4d022071143ebac411c8304061ac6) by SDC PERFORMANCE™️ (https://sketchfab.com/3Duae), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [bugatti centodieci](https://sketchfab.com/3d-models/bugatti-centodieci-e6512e977ec2446da50e4c2e732b6b0b) by amogusstrikesback2 (https://sketchfab.com/amogusstrikesback2), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [lamborghini sian fkp 37](https://sketchfab.com/3d-models/lamborghini-sian-fkp-37-d0ee571a961d4a6badc0739e4e0c26da) by amogusstrikesback2 (https://sketchfab.com/amogusstrikesback2), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Cruise Ship](https://sketchfab.com/3d-models/cruise-ship-c5b81544306e43fe93aaebdde02fef62) by Gman The Cruise Dude (https://sketchfab.com/gmanisdabossatbeastmode), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Lamborghini Aventador SVJ - SC20 EDITION - SDC™️](https://sketchfab.com/3d-models/lamborghini-aventador-svj-sc20-edition-sdctm-f5200e2c564a4ebab12c7e0f606a1303) by SDC PERFORMANCE™️ (https://sketchfab.com/3Duae), [CC-BY-NC-ND-4.0](http://creativecommons.org/licenses/by-nc-nd/4.0/).
+- [Cruise Ship](https://sketchfab.com/3d-models/cruise-ship-bb782326932e4c179e34f3d6c8e36b86) by farhad.Guli (https://sketchfab.com/farhad.Guli), [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/).
+- [Disney Wish Cruise Ship](https://sketchfab.com/3d-models/disney-wish-cruise-ship-83b8669acb0040c69e536942d091a504) by Gman The Cruise Dude (https://sketchfab.com/gmanisdabossatbeastmode), [CC-BY-ND-4.0](http://creativecommons.org/licenses/by-nd/4.0/).
+
+
+## Apron services
+
+The following equipment was scaled, re-centred and compressed for display under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [Airport Catering Truck](https://sketchfab.com/3d-models/airport-catering-truck-289f4e2cfa3f4722b0476b1fc37681d8) by spot1studios (https://sketchfab.com/spot1studios)
+- [Fuel Truck](https://sketchfab.com/3d-models/fuel-truck-443da3cd0f4547c980e52168bfbe7b76) by simonthedigger (https://sketchfab.com/abdullahjavedyo90)
+- [Lowpoly Cartoon Mobile Gangway](https://sketchfab.com/3d-models/lowpoly-cartoon-mobile-gangway-2a316532ba1e4fe79e2904ae3e3d5b89) by Lukman Adhitio (https://sketchfab.com/lukmanadhitio)
+
+- [Aerobridge](https://sketchfab.com/3d-models/aerobridge-7d132f9ad9444a4bac674ba8269de5cf) by [killer456](https://sketchfab.com/killer456), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Repainted and articulated as telescoping galleries, stairs and a swivelling cab.
+
+- [Airport Baggage Tractor & Cart – Free Sample](https://sketchfab.com/3d-models/airport-baggage-tractor-cart-free-sample-fe59d72c444c4812a48df894803185ec) by [PromptKettle](https://sketchfab.com/promptkettle). Simplified, with separate tractors and coupled trailers.
+- [Naftal truck Algeria](https://sketchfab.com/3d-models/naftal-truck-algeria-e4a31d45250a4922a8753c4f4b12c862) by [Belmihoub](https://sketchfab.com/belmihoubm1). Rescaled with reduced geometry and revised paint.
+
+The [Airport pushback tug](https://sketchfab.com/3d-models/airport-pushback-tug-d165180208494a90a604d3811c94a1a6) by [Pilot_WL](https://sketchfab.com/Pilot_WL) is used under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Adaptations include the terminal livery, axle pivots and towbar animation.
+
+The [GameAsset – Airport Pushback](https://sketchfab.com/3d-models/gameasset-airport-pushback-b7fce88407db486fa9a082042424c15f) by [Loïc ALIX](https://sketchfab.com/loic.alix) is used under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The towbarless variant uses one detail level, revised glazing and animated axles and wheel clamps.
+
+Formula 1 logo via [Simple Icons](https://simpleicons.org/icons/f1.svg).
+
+## Ferrari models
+
+Both models by [vecarz](https://sketchfab.com/heynic) have been scaled, compressed and adapted with separate wheels and projected lamp guides.
+
+- [Daytona SP3](https://sketchfab.com/3d-models/ferrari-daytona-sp3-2022-wwwvecarzcom-ce0844ab396143f69628188fc39fa8bf) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [LaFerrari](https://sketchfab.com/3d-models/ferrari-laferrari-wwwvecarzcom-979f7085012e4d6399f38de3f9c39012) — the model and its adaptation are available under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+## RJ Airport · 2026-12-29
+
+- [Concrete Floor Worn 001](https://polyhaven.com/a/concrete_floor_worn_001) and [Kloofendal 48d Partly Cloudy (Pure Sky)](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) from [Poly Haven, CC0](https://polyhaven.com/license). The scene uses WebP versions of the slab colour and OpenGL normal maps and the equirectangular sky. The grass and asphalt share the existing circuit textures.
+- The lounge and service-level surfaces use original AI-generated architectural reference textures. The [airport release notes](/airport/) show real-time browser captures.
+- The apron draws instances of the existing liveries listed above. Each model keeps its original attribution and license. Stand assignments, structures and lighting are part of the fictional RJ airfield.
+
+## Race grids and replay cars
+
+The Formula and GT fields use [Oracle Red Bull F1 Car RB19 2023](https://sketchfab.com/3d-models/oracle-red-bull-f1-car-rb19-2023-e4afe46f3aab4b23a418da06fc163821) by [Redgrund](https://sketchfab.com/redgrund) and [Free Lamborghini Revuelto](https://sketchfab.com/3d-models/free-lamborghini-revuelto-cf52245eb68f48daa909c7ad2a8deaa3) by [ALIEEEN](https://sketchfab.com/ALIEEEN). Both adaptations retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The racing versions simplify the meshes at three distances, adjust wheel placement and add team colours, race numbers and lights. The GT also carries a rear wing.
+
+## New York and the south-eastern circuits
+
+New York uses map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/). The [derived map database, source and conversion notes](/atlas/new-york/README.txt) are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Elevations were sampled and smoothed from [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/), including terrain data courtesy of the U.S. Geological Survey. The outer coastline, individual landmarks and lighting are adaptations for the game.
+
+The six new circuit centrelines are projected and resampled from Tomislav Bacinger’s [F1 circuits](https://github.com/bacinger/f1-circuits) under the [MIT licence](/spa-license.txt). The game adjusts start positions, corner radii and track sections. Elevations, pit lanes, buildings, scenery and connecting roads are interpretations. Reference layouts include [Monaco](https://www.formula1.com/en/racing/2025/monaco), [Baku](https://www.formula1.com/en/racing/2025/azerbaijan), [Silverstone](https://www.formula1.com/en/racing/2025/great-britain), [Imola](https://www.formula1.com/en/racing/2025/emiliaromagna), [Yas Marina](https://www.formula1.com/en/racing/2025/united-arab-emirates) and [Spielberg](https://www.formula1.com/en/racing/2025/austria).
+
+## Shanghai, Hong Kong and Guangzhou
+
+[Map data © OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/). The [derived databases and conversion notes](/atlas/deltas/README.txt) are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Terrain is sampled and smoothed from [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) with elevation data courtesy of the U.S. Geological Survey.
+
+[Land-cover data](https://esa-worldcover.org/en/data-access) © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resampled for vegetation, relief and estimated development on unmapped plots.
+
+## World circuits and the Turini stage
+
+Monza, Suzuka, Interlagos and Mugello use [F1 circuits](https://github.com/bacinger/f1-circuits) by Tomislav Bacinger, adapted under the [MIT licence](/spa-license.txt). Their surroundings and the Nürburgring Nordschleife use [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/). [Derived databases, ODbL 1.0 and full credits](/atlas/racing/README.txt) include terrain credits for Mapzen, USGS, NASA/NGA and EU-DEM. T13 timing line cross-check © GeoBasis-DE / LVermGeoRP 2026, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [www.lvermgeo.rlp.de](https://www.lvermgeo.rlp.de), Daten bearbeitet.
+
+Le Mans and Col de Turini use adapted IGN France road, relief and building data from BD ORTHO®, BD TOPO® and RGE ALTI®, retrieved on 29 December 2026 through Géoplateforme under the [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
+
+## World GP · fifth vehicle collection
+
+The following 3D models were scaled, fitted with moving wheel assemblies, prepared for lighting, compressed for the browser and rendered for the garage cards. Each model and its adaptation retain the terms linked below.
+
+- `f1-gtr-fina` · [1995 McLaren F1 GTR Fina](https://sketchfab.com/3d-models/1995-mclaren-f1-gtr-fina-9bfec98a70ee4e06b4c4d27075024186) by [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `diablo-gt` · [2000 Lamborghini Diablo GT](https://sketchfab.com/3d-models/2000-lamborghini-diablo-gt-adf40447a32c49e9a382a56bc5c89797) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `m3-gtr-nfs` · [2005 BMW M3 E46 GTR - NFS Most Wanted](https://sketchfab.com/3d-models/2005-bmw-m3-e46-gtr-nfs-most-wanted-2999936a393340c0a389c6bd31961a63) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `r34-nismo` · [2005 Nismo Nissan Skyline R34 GTR Z Tune](https://sketchfab.com/3d-models/2005-nismo-nissan-skyline-r34-gtr-z-tune-6a0e311f8c404fbaad783ed587014c1d) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `zonda-f` · [2005 Pagani Zonda F](https://sketchfab.com/3d-models/2005-pagani-zonda-f-708ee246211244a88aa3c36f0f21f4df) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `q7-v12` · [2009 Audi Q7 V12 TDI](https://sketchfab.com/3d-models/2009-audi-q7-v12-tdi-22f4d1348e464023a3f383d4327d917d) by [OUTPISTON](https://sketchfab.com/outpiston) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `q7-v12-ii` · [2009 Audi Q7 V12 TDI](https://sketchfab.com/3d-models/2009-audi-q7-v12-tdi-fb78f278a774418ebb3cc53a995adddc) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `zonda-cinque` · [2009 Pagani Zonda Cinque](https://sketchfab.com/3d-models/2009-pagani-zonda-cinque-4f1b029b380f48c097dc294b8a98fe96) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `zonda-roadster` · [2010 Pagani Zonda Cinque Roadster](https://sketchfab.com/3d-models/2010-pagani-zonda-cinque-roadster-b9c91454535f4709981e9c0fc58df7ba) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `918-rsr` · [2010 Porsche 918 RSR](https://sketchfab.com/3d-models/2010-porsche-918-rsr-5c2f1ffce8ab4e01b05fb8d3f17a9ea0) by [OUTPISTON](https://sketchfab.com/outpiston) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `veneno-roadster` · [2014 Lamborghini Veneno Roadster](https://sketchfab.com/3d-models/2014-lamborghini-veneno-roadster-73aa3eac51fc4b59a51a5cca0eb24b01) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `huayra-bc` · [2016 Pagani Huayra BC](https://sketchfab.com/3d-models/2016-pagani-huayra-bc-013a102992cb4dda9035e018b7a6addb) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `centenario-roadster` · [2017 Lamborghini Centenario Roadster](https://sketchfab.com/3d-models/2017-lamborghini-centenario-roadster-d00e1300f0e54454b35c868c76ede002) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `r8-lms` · [2019 Audi R8 LMS GT3](https://sketchfab.com/3d-models/2019-audi-r8-lms-gt3-026a2639ecce4f0ea23f0264bd5cc243) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `i8-roadster` · [2019 BMW i8 Roadster](https://sketchfab.com/3d-models/2019-bmw-i8-roadster-57f9d1de23534a80878d048684c0e60f) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `urus-19` · [2019 Lamborghini Urus](https://sketchfab.com/3d-models/2019-lamborghini-urus-9ef2fd625ba54ea39226ea5d043c0e13) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `svj-63` · [2020 Lamborghini Aventador SVJ 63 Roadster](https://sketchfab.com/3d-models/2020-lamborghini-aventador-svj-63-roadster-3a1191226c534574bf00f491d0deea0d) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `r8-green` · [2021 Audi R8 Green Hell Edition](https://sketchfab.com/3d-models/2021-audi-r8-green-hell-edition-8ab3e0f5f18b46508fd9caefbf0f9b33) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `er9` · [2021 — Lotus E-R9 Concept](https://sketchfab.com/3d-models/2021-lotus-e-r9-concept-e7509b33992c4e82a4f4057d6f96efbc) by [kevin (ケビン)](https://sketchfab.com/sohyalebret) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `lykan-halloween` · [2022 W Motors Lykan Hypersport Asphalt Halloween](https://sketchfab.com/3d-models/2022-w-motors-lykan-hypersport-asphalt-halloween-58b2ec3ab10d41388801889b1197594d) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `urus-performante` · [2023 Lamborghini Urus Performante](https://sketchfab.com/3d-models/2023-lamborghini-urus-performante-cfa6d080a50745a98774fbb582892766) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `911-rennsport` · [2023 Porsche 911 GT3 R rennsport](https://sketchfab.com/3d-models/2023-porsche-911-gt3-r-rennsport-68444f37bfa144c4b0d5afbe8c5f6968) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `dbx707` · [2023_aston_martin_dbx707](https://sketchfab.com/3d-models/2023-aston-martin-dbx707-fdc9f47299bd49c08e4c628171a60111) by [007](https://sketchfab.com/tangwang920) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `imola-roadster` · [2024 Pagani Imola Roadster](https://sketchfab.com/3d-models/2024-pagani-imola-roadster-ee19c8732a3e42c99725a51ba5f01a7f) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `9x8` · [2024 Peugeot 9X8 Hybrid Hypercar LMH](https://sketchfab.com/3d-models/2024-peugeot-9x8-hybrid-hypercar-lmh-0f86d9080f9a4ae891f6361dd72b34ea) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `urus-se` · [2025 Lamborghini Urus SE](https://sketchfab.com/3d-models/2025-lamborghini-urus-se-cc113385b7e34481af5e50a2fb8b6b2e) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `huayra-evo` · [2025 Pagani Huayra R Evo Roadster](https://sketchfab.com/3d-models/2025-pagani-huayra-r-evo-roadster-4950e65962044c8b90d0e1b140ca9868) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `a8-custom` · [Audi A8 Custom 2018](https://sketchfab.com/3d-models/audi-a8-custom-2018-cd094d03f7684809900a929a9c88c8db) by [everhard](https://sketchfab.com/everhard) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `a8-d2` · [Audi A8 D2](https://sketchfab.com/3d-models/audi-a8-d2-72dc36675c51403da28444ec76ee8a11) by [🇷🇴シRuletăシ🇷🇴](https://sketchfab.com/romanian_guy_0069) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `audi-novulari` · [Audi Novulari](https://sketchfab.com/3d-models/audi-novulari-e957da9a57d5453493e8c44a0cb62d93) by [hartwelkisaka](https://sketchfab.com/hartwelkisaka) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `m3-ac` · [BMW M3 GTR E46 Street ACschnitzer BlackEdition](https://sketchfab.com/3d-models/bmw-m3-gtr-e46-street-acschnitzer-blackedition-7f060f9d44b74c34a5184399a6cfc6d7) by [ᗩᒪE᙭. Kᗩ.🚗](https://sketchfab.com/Alex.Ka.) · [CC-BY-NC-4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- `veneno-custom` · [Custom Lamborghini Veneno (2014)](https://sketchfab.com/3d-models/custom-lamborghini-veneno-2014-1fec18efea6c478bb066b7ce2a1d8887) by [Jumping Jax](https://sketchfab.com/JumpingJax) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `fxx-k` · [Ferrari Fxx K 2015 — www.vecarz.com](https://sketchfab.com/3d-models/ferrari-fxx-k-2015-wwwvecarzcom-0ede942688584219ac035ab097f3dfee) by [vecarz](https://sketchfab.com/heynic) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `venom-f5` · [2023 Hennessey Venom F5 Roadster](https://sketchfab.com/3d-models/2023-hennessey-venom-f5-roadster-9f1ec855da754503b06fbb84dfffcbfe) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `centenario-blue` · [Lamborghini Centenario LP-770 Baby Blue SDC](https://sketchfab.com/3d-models/lamborghini-centenario-lp-770-baby-blue-sdc-f15037dd5fcd4f09b13fb9f2ce9e21cc) by [SDC PERFORMANCE™️](https://sketchfab.com/3Duae) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `veneno-13` · [Lamborghini Veneno 2013 3D Model](https://sketchfab.com/3d-models/lamborghini-veneno-2013-3d-model-13e3590d9cc440f28d03bc02512f37e4) by [IPfuentes](https://sketchfab.com/IPfuentes) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `brabus-850` · [Mersedes-Benz S-class W223 \[BRABUS 850\]](https://sketchfab.com/3d-models/mersedes-benz-s-class-w223-brabus-850-297e1da45b874276aae24c4a8ec10982) by [Black Snow](https://sketchfab.com/BlackSnow02) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `r34-ztune` · [Nissan GTR R34 Z -Tune](https://sketchfab.com/3d-models/nissan-gtr-r34-z-tune-a28e46832be346a88ed7f0b323eb9c75) by [シRuletăシ](https://sketchfab.com/romanian_guy_0069) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `huayra` · [Pagani Huayra \[Free\]](https://sketchfab.com/3d-models/pagani-huayra-free-c2d61a9f53a54a229547bb76e4b71e25) by [Black Snow](https://sketchfab.com/BlackSnow02) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `utopia` · [Pagani Utopia 2023](https://sketchfab.com/3d-models/pagani-utopia-2023-a8a0264c80714a21b6f3e2ab4b538b0b) by [DFLEX](https://sketchfab.com/DFLEX) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `992-rexy` · [Porsche 992 GT3 R "Rexy"](https://sketchfab.com/3d-models/porsche-992-gt3-r-rexy-2febf6b976e147b391f96ae471dfc598) by [VTX](https://sketchfab.com/VTX_car) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- `488-evo` · [ferrari 488 challenge evo](https://sketchfab.com/3d-models/ferrari-488-challenge-evo-ecd56e1ef7aa4d3ca842b6bf09c6bb4e) by [amogusstrikesback2](https://sketchfab.com/amogusstrikesback2) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `urus-carbone` · [( FREE ) Lamborghini Urus - SDC Carbone Edition](https://sketchfab.com/3d-models/free-lamborghini-urus-sdc-carbone-edition-647849f2b10e42a39365a0f572968f5e) by [SDC PERFORMANCE™️](https://sketchfab.com/3Duae) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `veneno-vecarz` · [2013 Lamborghini Veneno](https://sketchfab.com/3d-models/2013-lamborghini-veneno-d0cb32a70c3d4aa6b6036122f4924667) by [Ddiaz Design](https://sketchfab.com/ddiaz-design) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `lambo-vgt` · [Lamborghini Vision Gran Turismo - Special studio](https://sketchfab.com/3d-models/lamborghini-vision-gran-turismo-special-studio-aae1487efe0e4a2c88a218eb1d897607) by [SDC PERFORMANCE™️](https://sketchfab.com/3Duae) · [CC-BY-NC-4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- `gtr-r35` · [Nissan GTR R35](https://sketchfab.com/3d-models/nissan-gtr-r35-51c912a8310c4e00a82ad7673d84228a) by [Ciasny](https://sketchfab.com/Ciasny) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `gtr-nismo` · [Nissan GTR R35 Nismo](https://sketchfab.com/3d-models/nissan-gtr-r35-nismo-3ada6685647f46d99f53e3d41251d2d4) by [DRIVER-FIRE](https://sketchfab.com/DRIVER-FIRE) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `gtr-max` · [Nissan GTRs - Max (NFS Most Wanted BMW Version)](https://sketchfab.com/3d-models/nissan-gtrs-max-nfs-most-wanted-bmw-version-1d4a30cf127c426b9e8d8a46aded19df) by [Allay Design](https://sketchfab.com/Alister.Dsa) · [SKETCHFAB Standard](https://sketchfab.com/licenses)
+- `huayra-r` · [pagani huayra r](https://sketchfab.com/3d-models/pagani-huayra-r-079e89c7a4ef4f4f8733e4a8887114cb) by [amogusstrikesback2](https://sketchfab.com/amogusstrikesback2) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `cybertruck` · [Tesla Cybertruck Foundation Series (2024)](https://sketchfab.com/3d-models/tesla-cybertruck-foundation-series-2024-b33f210c060d4bb1bdc73512e84c722e) by [geyges](https://sketchfab.com/geyges) · [Sketchfab Free Standard](https://sketchfab.com/licenses)
+- `model-s` · [Tesla Model S (2020)](https://sketchfab.com/3d-models/tesla-model-s-2020-5fc004265dbf400b907f7c0e4e32459b) by [geyges](https://sketchfab.com/geyges) · [Sketchfab Free Standard](https://sketchfab.com/licenses)
+- `model-x` · [Tesla Model X (2015-2020)](https://sketchfab.com/3d-models/tesla-model-x-2015-2020-b19485b7dbaa4e248c82f3cdb3b275ba) by [geyges](https://sketchfab.com/geyges) · [Sketchfab Free Standard](https://sketchfab.com/licenses)
+- `roadster-20` · [Tesla Roadster 2020](https://sketchfab.com/3d-models/tesla-roadster-2020-1fbf29e297bd4a17ac39a00a378441d8) by [metarex.4d](https://sketchfab.com/metarex.4d) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `roadster-vecarz` · [Tesla Roadster 2020 — www.vecarz.com](https://sketchfab.com/3d-models/tesla-roadster-2020-wwwvecarzcom-fac3d813620f4c4a95da1933c2592069) by [vecarz](https://sketchfab.com/heynic) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- `ford-gt-66` · [2017 — Ford GT ’66 Heritage Edition](https://sketchfab.com/3d-models/2017-ford-gt-66-heritage-edition-39158dfbad454759b117835972e47cde) by [kevin (ケビン)](https://sketchfab.com/sohyalebret) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
