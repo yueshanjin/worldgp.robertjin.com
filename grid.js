@@ -6,6 +6,13 @@ const hub=$('hub'),editor=$('editor'),detail=$('detail')
 const production=location.hostname==='worldgp.robertjin.com'||location.hostname.endsWith('.github.io')
 const game=production?'https://robertjin.com':location.origin
 const pref='worldgp.v1'
+const lessonKey='worldgp.driving.v1'
+let learnt=!!stored(lessonKey),teaching=false
+function dismissTutorial(){
+  learnt=true
+  $('training').hidden=true
+  try{localStorage.setItem(lessonKey,'seen')}catch{}
+}
 function stored(key){
   try{return localStorage.getItem(key)}catch{return null}
 }
@@ -45,6 +52,13 @@ let cars,tracks,chosen,state,track,mode,page,invitation,active,timeout
 let panelReturn=null
 const remember=()=>{
   try{localStorage.setItem(pref,JSON.stringify(state))}catch{}
+  // Keep a bookmarked setup in sync when the driver changes its car or course.
+  const url=new URL(location.href)
+  for(const [field,value] of Object.entries(state)){
+    const key=field==='size'?'grid':field
+    if(url.searchParams.has(key))url.searchParams.set(key,value)
+  }
+  if(url.href!==location.href)history.replaceState(history.state,'',url)
 }
 function update(changes={}){
   Object.assign(state,changes)
@@ -68,6 +82,7 @@ function update(changes={}){
   for(const b of document.querySelectorAll('[data-mode]'))selected(b,b.dataset.mode===mode)
   const online=mode==='multi',solo=mode==='trial',stage=track.open
   const field=online?'2–6 drivers':stage?'Timed stage':state.size+' cars'
+  $('training').hidden=online||learnt
   $('kind').textContent=online?'Private room':solo?'Solo session':stage?'Point to point':'Single player'
   $('headline').textContent=circuitType(state,track)
   $('summary').textContent=[
@@ -78,7 +93,7 @@ function update(changes={}){
   $('launch').firstElementChild.textContent=online?'Open lobby':solo?'Start session':stage?'Start stage':'Start race'
   $('car').textContent=chosen.name
   $('model').textContent=chosen.sub
-  $('carPic').src=game+chosen.photo
+  $('carPic').src=chosen.photo
   $('track').textContent=track.name
   $('distance').textContent=track.country+'   /   '+track.km.toFixed(3)+' km'
   $('map').replaceChildren(route(track))
@@ -131,7 +146,21 @@ function garage(make,line){
   const info=document.createElement('span')
   const stock=cars.filter(c=>(!make||c.make===make)&&(!line||c.line===line))
   info.textContent=stock.length+(stock.length===1?' car':' cars')
-  trail.append(info,credits)
+  const exhibit=button('Rail exhibit',async()=>{
+    const resume=()=>garage(make,line)
+    header('Transperth A-Series',resume)
+    const box=makeGrid('exhibit')
+    box.textContent='Loading gallery…'
+    try{
+      const {openRail}=await import('./rail/gallery.js')
+      if(box.isConnected&&editor.open){
+        box.replaceChildren()
+        openRail(box,resume)
+      }
+    }catch{box.textContent='Gallery unavailable. Go back to try again.'}
+  })
+  exhibit.id='railEntry'
+  trail.append(info,exhibit,credits)
   const list=makeGrid('models')
   const done=new Set()
   for(const c of stock){
@@ -152,10 +181,10 @@ function garage(make,line){
     const img=new Image()
     img.alt=''
     img.loading=hot?'eager':'lazy'
-    img.src=game+(hot?chosen:c).photo
+    img.src=(hot?chosen:c).photo
     const title=document.createElement('b'),sub=document.createElement('span')
-    title.textContent=folder?dir:c.name
-    sub.textContent=folder?subset.length+' cars':c.sub
+    title.textContent=folder?dir:!make?c.make:c.name
+    sub.textContent=folder?subset.length+' cars':!make?c.name:c.sub
     b.append(img,title,sub)
     if(folder)b.insertAdjacentHTML('beforeend',icon('arrow'))
     list.append(b)
@@ -209,7 +238,14 @@ function setup(){
 function controls(){
   header('Controls')
   const content=makeGrid('keys')
-  const items=[['W / ↑','Accelerate'],['S / ↓','Brake or reverse'],['A D / ← →','Steer'],['R','Rejoin nearby'],['V','Camera views'],['M','Switch vehicle'],['L','Headlights'],['N','Weather'],['G','Race menu'],['P','Multiplayer']]
+  const practice=button('Start driving tutorial',()=>{closeEditor();start(true)})
+  practice.className='practice'
+  const help=document.createElement('p')
+  help.textContent='Practice at Spa in daylight with steering assist. Your race setup stays saved.'
+  content.append(practice,help)
+  const items=matchMedia('(pointer:coarse)').matches
+    ?[['↑','Accelerate'],['↓','Brake or reverse'],['Left stick','Steer'],['Rejoin','Return to the track'],['Camera','Change view'],['Vehicles','Switch car'],['Race','Set up a race']]
+    :[['W / ↑','Accelerate'],['Space','Brake'],['S / ↓','Slow down or reverse'],['A D / ← →','Steer'],['R','Rejoin nearby'],['V','Camera views'],['M','Switch vehicle'],['L','Headlights'],['N','Weather'],['G','Race menu'],['P','Multiplayer']]
   for(const [binding,text] of items){
     const k=document.createElement('kbd'),desc=document.createElement('span')
     k.textContent=binding
@@ -225,7 +261,7 @@ function openEditor(key){
   page=key
   panelReturn=document.activeElement
   editor.showModal()
-  if(key==='garage')garage(chosen.make,chosen.line)
+  if(key==='garage')cars.some(c=>c!==chosen&&c.make===chosen.make)?garage(chosen.make,chosen.line):garage()
   if(key==='circuits')circuits()
   if(key==='setup')setup()
   if(key==='controls')controls()
@@ -236,7 +272,9 @@ function finish(car){
   active=null
   hub.inert=false
   $('loading').hidden=true
-  if(cars.some(c=>c.id===car))update({car})
+  if(teaching&&car)dismissTutorial()
+  if(!teaching&&cars.some(c=>c.id===car))update({car})
+  teaching=false
   $('launch').focus({preventScroll:true})
 }
 function failed(){
@@ -246,10 +284,27 @@ function failed(){
   $('loadingLabel').textContent='Session unavailable'
   $('loadingText').textContent='Check your connection and WebGL support, then try again.'
 }
-function start(){
+function start(training=false){
   if(!state||active||editor.open)return
-  // Direct links keep the previous driving client available during rollout.
-  location.assign(gameLink(state,track,game,mode==='multi'?invitation:''))
+  teaching=training
+  const session=training?{...state,circuit:'spa',mode:'trial',difficulty:'easy',assist:'high',view:'chase',weather:'day'}:state
+  const venue=training?tracks.find(t=>t.id==='spa'):track
+  hub.inert=true
+  const curtain=$('loading')
+  curtain.classList.remove('stalled')
+  curtain.hidden=false
+  $('loadingLabel').textContent=training?'Driving tutorial':track.name
+  $('loadingText').textContent='Preparing '+chosen.name+'…'
+  const f=document.createElement('iframe')
+  f.title='World GP race'
+  f.allow='fullscreen; autoplay; clipboard-write; gamepad'
+  const launchURL=new URL(gameLink(session,venue,game,session.mode==='multi'?invitation:''))
+  if(training)launchURL.searchParams.set('tutorial','')
+  f.src=launchURL.href
+  active=f
+  document.body.append(f)
+  $('cancel').focus()
+  timeout=setTimeout(failed,110000)
 }
 window.addEventListener('message',e=>{
   if(!active||e.origin!==game||e.source!==active.contentWindow)return
@@ -264,7 +319,9 @@ window.addEventListener('message',e=>{
   }
 })
 $('cancel').onclick=()=>finish()
-$('launch').onclick=start
+$('launch').onclick=()=>start()
+$('learn').onclick=()=>start(true)
+$('skipIntro').onclick=()=>{dismissTutorial();$('launch').focus()}
 $('dismiss').onclick=closeEditor
 editor.oncancel=e=>{e.preventDefault();back()}
 editor.onclick=e=>{if(e.target===editor)closeEditor()}
